@@ -2,12 +2,15 @@
   const dialog = document.querySelector('.study-poster-dialog');
   if (!dialog || typeof dialog.showModal !== 'function') return;
   const image = dialog.querySelector('.study-poster-content img');
+  const title = dialog.querySelector('#study-poster-title');
+  const defaultTitle = title.textContent;
   let opener;
   document.querySelectorAll('[data-study-poster]').forEach(link => {
     link.addEventListener('click', event => {
       if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
       event.preventDefault();
       opener = link;
+      title.textContent = link.dataset.studyTitle || defaultTitle;
       image.src = link.href;
       image.alt = link.querySelector('img')?.alt || link.textContent.trim();
       dialog.showModal();
