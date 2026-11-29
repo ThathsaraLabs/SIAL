@@ -14,3 +14,19 @@
   .home-stat dt { font-size: 11px; line-height: 1.5; }
   .home-stat:last-child { padding-right: 0; }
 }
+
+.home-highlights .section-head h2 { font-size: clamp(1.9rem, 3.2vw, 2.8rem); letter-spacing: -.035em; word-spacing: .1em; }
+.highlight-grid { display: grid; grid-template-columns: 1.2fr 1fr 1fr; gap: 22px; align-items: stretch; }
+.highlight-card { min-width: 0; overflow: hidden; border: 1px solid var(--line); border-top: 3px solid #348783; border-radius: 16px; background: #fff; }
+.highlight-card a { display: flex; height: 100%; flex-direction: column; text-decoration: none; color: inherit; }
+.highlight-card img { display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; }
+.highlight-featured img { object-fit: contain; background: #f0f5f4; }
+.highlight-copy { display: flex; flex: 1; flex-direction: column; align-items: start; gap: 14px; padding: 24px; }
+.highlight-copy h3 { font-size: 1.3rem; line-height: 1.35; letter-spacing: -.025em; word-spacing: .08em; }
+.highlight-copy > p:not(.tag) { color: var(--muted); line-height: 1.7; font-size: .9rem; }
+.highlight-copy .text-link { margin-top: auto; padding-top: 8px; font-size: .85rem; }
+.highlight-card a:hover .text-link { text-decoration: underline; text-underline-offset: 4px; }
+@media (max-width: 800px) {
+  .highlight-grid { grid-template-columns: 1fr; }
+  .highlight-copy { padding: 22px; }
+}
