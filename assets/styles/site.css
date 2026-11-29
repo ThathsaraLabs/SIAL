@@ -1143,3 +1143,7 @@ section[id],.study-page [id],#driving-app,#driving-videos,#ai-course{scroll-marg
 .footer-branch-grid strong,.footer-branch-grid span{display:block}
 .footer-branch-grid strong{margin-bottom:3px;color:#f4fafb;font-size:.86rem}
 @media(max-width:640px){.branch-address-grid,.footer-branch-grid{grid-template-columns:1fr}.branch-address-card{padding:21px}}
+
+/* Academy name and its full form stay together in the shared brand. */
+.brand { font-size: 22px; letter-spacing: -.045em; }
+.brand-sub { max-width: 34ch; font-size: 9px; letter-spacing: .025em; line-height: 1.4; }
