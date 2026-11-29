@@ -1147,3 +1147,6 @@ section[id],.study-page [id],#driving-app,#driving-videos,#ai-course{scroll-marg
 /* Academy name and its full form stay together in the shared brand. */
 .brand { font-size: 22px; letter-spacing: -.045em; }
 .brand-sub { max-width: 34ch; font-size: 9px; letter-spacing: .025em; line-height: 1.4; }
+
+.brand { word-spacing: .18em; }
+.brand-sub { word-spacing: normal; }

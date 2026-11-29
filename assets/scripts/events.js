@@ -9,7 +9,9 @@ function showPoster(index) {
   posterIndex = (index + posterLinks.length) % posterLinks.length;
   const link = posterLinks[posterIndex];
   const imageDescription = link.querySelector('img').alt;
-  posterTitle.textContent = link.querySelector('h3')?.textContent ?? imageDescription;
+  posterTitle.textContent = document.body.classList.contains('photo-gallery-page')
+    ? 'Gallery'
+    : link.querySelector('h3')?.textContent ?? imageDescription;
   posterImage.alt = imageDescription;
   posterImage.src = link.href;
   posterPosition.textContent = `${posterIndex + 1} / ${posterLinks.length}`;

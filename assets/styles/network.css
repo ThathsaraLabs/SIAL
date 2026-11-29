@@ -35,3 +35,5 @@
 }
 
 .network-copy .network-identity h1 { font-weight: 800; letter-spacing: -.035em; }
+
+.network-copy .network-identity h1 { word-spacing: .18em; }
