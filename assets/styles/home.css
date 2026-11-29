@@ -30,3 +30,7 @@
   .highlight-grid { grid-template-columns: 1fr; }
   .highlight-copy { padding: 22px; }
 }
+
+.highlight-free { border-color: #348783; background: #f4faf5; }
+.highlight-free-banner { margin: 0; padding: 12px 20px; background: #126764; color: #fff; text-align: center; font-size: 1.15rem; font-weight: 800; letter-spacing: .06em; }
+.highlight-free .highlight-copy .tag { color: #126764; font-weight: 800; }
