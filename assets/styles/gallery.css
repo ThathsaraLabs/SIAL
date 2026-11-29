@@ -58,3 +58,5 @@
   .uok-grid .gallery-photo { aspect-ratio: auto; }
   .uok-grid .gallery-photo img { height: auto; }
 }
+
+.photo-album .section-head h2 { letter-spacing: -.035em; word-spacing: .12em; }

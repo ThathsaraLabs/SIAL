@@ -1,4 +1,6 @@
 const sinhala = new Map([
+  ['Sri Lanka – SIAL Academy', 'ශ්‍රී ලංකාව – සියල් ඇකඩමිය'],
+  ['SIAL Academy Community Activities', 'සියල් ඇකඩමියේ ප්‍රජා ක්‍රියාකාරකම්'],
   ['UNIVERSITY OF KELANIYA', 'කැලණිය විශ්වවිද්‍යාලය'],
   ['Building Educational Bridges Between Sri Lanka and South Korea', 'ශ්‍රී ලංකාව සහ දකුණු කොරියාව අතර අධ්‍යාපනික සබඳතා ගොඩනැඟීම'],
   ['SIAL Academy proudly facilitated a meeting between distinguished South Korean university professors and the Vice Chancellor of the University of Kelaniya, Sri Lanka, to explore opportunities for Sri Lankan students to pursue higher education in South Korea.', 'ශ්‍රී ලාංකික සිසුන්ට දකුණු කොරියාවේ උසස් අධ්‍යාපනය හැදෑරීමේ අවස්ථා සොයා බැලීම සඳහා දකුණු කොරියානු විශ්වවිද්‍යාල මහාචාර්යවරුන් සහ කැලණිය විශ්වවිද්‍යාලයේ උපකුලපතිවරයා අතර හමුවක් සංවිධානය කිරීමට සියල් ඇකඩමිය සාඩම්බරයෙන් පහසුකම් සැලසීය.'],
