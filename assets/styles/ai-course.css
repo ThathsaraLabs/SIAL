@@ -70,6 +70,8 @@
 .ai-source-intro li, .ai-full-content li { margin-top: 10px; color: var(--muted); line-height: 1.8; }
 .ai-source-intro .actions { margin-top: 22px; }
 .ai-full-content h2, .ai-full-content h3 { margin-top: 28px; }
+.ai-full-content:lang(si), #syllabus:lang(si) { font-family: "Noto Sans Sinhala", "Nirmala UI", "Iskoola Pota", sans-serif; overflow-wrap: break-word; }
+.ai-full-content:lang(si) :is(h2, h3), #syllabus:lang(si) :is(h2, h3, h4, summary) { letter-spacing: normal; line-height: 1.65; }
 #syllabus > h3 { margin-top: 26px; margin-bottom: 20px; }
 #syllabus > p { margin-top: 18px; color: var(--muted); line-height: 1.8; }
 .ai-module-body { padding: 0 24px 24px; }
