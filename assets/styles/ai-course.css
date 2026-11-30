@@ -64,6 +64,8 @@
 }
 /* Full course detail and participant feedback. */
 .ai-source-intro { max-width: 1000px; }
+.ai-source-intro:lang(si) { font-family: "Iskoola Pota", "Noto Serif Sinhala", serif; font-size: 1.125rem; overflow-wrap: break-word; }
+.ai-source-intro:lang(si) :is(h2, h3) { font-family: inherit; letter-spacing: normal; line-height: 1.65; }
 .ai-source-intro h3 { margin-top: 28px; }
 .ai-source-intro p, .ai-full-content p { margin-top: 16px; color: var(--muted); line-height: 1.85; }
 .ai-source-intro ul, .ai-full-content ol { padding-left: 24px; margin: 18px 0; }
