@@ -87,3 +87,10 @@
   .founder-affiliation { max-width: none; }
   .lecturer-photo-placeholder { min-height: 130px; }
 }
+
+.portrait-inset .founder-photo {
+  width: calc(100% - 24px);
+  margin: 12px;
+  align-self: center;
+  border-radius: 10px;
+}

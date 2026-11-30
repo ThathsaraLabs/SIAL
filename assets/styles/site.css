@@ -1150,3 +1150,5 @@ section[id],.study-page [id],#driving-app,#driving-videos,#ai-course{scroll-marg
 
 .brand { word-spacing: .18em; }
 .brand-sub { word-spacing: normal; }
+
+.academy-email { display: inline-block; max-width: 100%; margin-top: 12px; overflow-wrap: anywhere; color: #126764; font-size: .9rem; font-weight: 700; text-underline-offset: 3px; }
