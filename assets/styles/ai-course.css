@@ -62,3 +62,51 @@
   .ai-module summary { padding: 16px; gap: 10px; }
   .ai-module ul { padding-left: 42px; }
 }
+/* Full course detail and participant feedback. */
+.ai-source-intro { max-width: 1000px; }
+.ai-source-intro h3 { margin-top: 28px; }
+.ai-source-intro p, .ai-full-content p { margin-top: 16px; color: var(--muted); line-height: 1.85; }
+.ai-source-intro ul, .ai-full-content ol { padding-left: 24px; margin: 18px 0; }
+.ai-source-intro li, .ai-full-content li { margin-top: 10px; color: var(--muted); line-height: 1.8; }
+.ai-source-intro .actions { margin-top: 22px; }
+.ai-full-content h2, .ai-full-content h3 { margin-top: 28px; }
+#syllabus > h3 { margin-top: 26px; margin-bottom: 20px; }
+#syllabus > p { margin-top: 18px; color: var(--muted); line-height: 1.8; }
+.ai-module-body { padding: 0 24px 24px; }
+.ai-module-body h4 { margin-top: 24px; font-size: 1rem; font-weight: 750; line-height: 1.6; }
+.ai-module-body p { margin-top: 12px; font-size: .9rem; color: var(--muted); line-height: 1.85; }
+.ai-module-grid { grid-template-columns: 1fr; }
+.ai-course-notes ul { padding-left: 22px; }
+.ai-certificate { display: grid; grid-template-columns: 1fr 1fr; align-items: center; gap: 36px; }
+.ai-certificate h3 { margin-bottom: 18px; }
+.ai-certificate p { color: var(--muted); line-height: 1.85; }
+.ai-certificate img { display: block; width: 100%; height: auto; border-radius: 12px; }
+.ai-certificate figcaption { margin-top: 12px; font-size: .8rem; color: var(--muted); }
+.ai-lecturer { grid-template-columns: 112px minmax(0, 1fr); align-items: start; gap: 28px; }
+.ai-lecturer-photo { width: 112px; max-width: 112px; border-radius: 12px; }
+.ai-lecturer .actions { margin-top: 20px; }
+.ai-feedback-intro { color: var(--muted); line-height: 1.8; margin: 20px 0 28px; max-width: 80ch; }
+.ai-feedback-grid { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 22px; align-items: start; }
+.ai-feedback-card { min-width: 0; border: 1px solid var(--line); background: #fff; border-radius: 14px; overflow: hidden; }
+.ai-feedback-card > a { display: block; }
+.ai-feedback-card img { display: block; width: 100%; height: auto; }
+.ai-feedback-card a > span { display: block; padding: 16px; color: #126764; font-size: .85rem; font-weight: 750; }
+.ai-feedback-card details { border-top: 1px solid var(--line); }
+.ai-feedback-card summary { padding: 16px; cursor: pointer; font-size: .9rem; font-weight: 750; }
+.ai-feedback-text { padding: 0 18px 22px; font-size: .9rem; line-height: 1.85; overflow-wrap: anywhere; }
+.ai-feedback-text p { margin-top: 12px; color: var(--muted); }
+.ai-whatsapp-contact { display: inline-block; line-height: 1.75; color: #126764; font-weight: 700; }
+.ai-enroll-grid h4 { margin-top: 14px; line-height: 1.7; font-size: .9rem; }
+@media (max-width: 800px) {
+ .ai-certificate, .ai-feedback-grid { grid-template-columns: 1fr; }
+ .ai-lecturer { grid-template-columns: 80px minmax(0,1fr); gap: 18px; }
+ .ai-lecturer-photo { width: 80px; max-width: 80px; }
+ .ai-lecturer h2 { font-size: 1.4rem; overflow-wrap: anywhere; }
+ .ai-lecturer p, .ai-lecturer a { overflow-wrap: anywhere; }
+ .ai-module-body { padding: 0 18px 22px; }
+}
+@media (max-width: 800px) {
+ .ai-lecturer { display: flow-root; }
+ .ai-lecturer-photo { float: left; margin: 0 18px 12px 0; }
+ .ai-lecturer p { clear: both; }
+}
